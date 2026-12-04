@@ -1,0 +1,19 @@
+# Arquivos de design, briefings, rascunhos e mídia bruta (fora do deploy)
+*.psd
+*.doc
+*.docx
+*.mp4
+~$*
+design-system*.html
+/*.png
+/*.jpg
+/*.jpeg
+
+# Assets não utilizados em img/
+img/logo-natalia.png
+img/dobra8-natalia-cutout.png
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
